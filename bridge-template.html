@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[GANTI: Judul Halaman] — Rekomendasi Jujur</title>
+<meta name="description" content="[GANTI: deskripsi singkat 1 kalimat tentang isi halaman ini]">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EA;
+    --paper-card:#FFFFFF;
+    --ink:#232420;
+    --ink-soft:#5B5C55;
+    --teal:#1F5C57;
+    --teal-deep:#123734;
+    --gold:#C08A2E;
+    --line:#DFDACB;
+    --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  .wrap{max-width:640px; margin:0 auto; padding:0 20px;}
+
+  /* ---------- Eyebrow strip ---------- */
+  .eyebrow-strip{
+    background:var(--teal-deep);
+    color:#EDEAD9;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    padding:8px 20px;
+    text-align:center;
+  }
+
+  /* ---------- Hero ---------- */
+  header.hero{
+    padding:44px 0 30px;
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    font-size:clamp(30px, 7vw, 42px);
+    line-height:1.08;
+    letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  h1 em{
+    font-style:italic;
+    font-weight:500;
+    color:var(--teal);
+  }
+  .hero-sub{
+    margin-top:16px;
+    font-size:16px;
+    color:var(--ink-soft);
+    max-width:52ch;
+  }
+  .hero-meta{
+    margin-top:20px;
+    display:flex;
+    gap:16px;
+    align-items:center;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--ink-soft);
+  }
+  .avatar-dot{
+    width:28px; height:28px; border-radius:50%;
+    background:var(--gold);
+    display:inline-block;
+  }
+
+  /* ---------- Intro copy ---------- */
+  .intro{
+    padding:28px 0 8px;
+    font-size:16px;
+  }
+  .intro p{margin-bottom:14px; color:var(--ink);}
+  .intro p:last-child{margin-bottom:0;}
+
+  /* ---------- Product cards ---------- */
+  .list{
+    padding:24px 0 8px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+  }
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    position:relative;
+  }
+  .card-rank{
+    position:absolute;
+    top:14px; left:14px;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-style:italic;
+    font-size:14px;
+    color:var(--teal);
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:3px 12px;
+    z-index:2;
+  }
+  .card-photo{
+    width:100%;
+    aspect-ratio:4/3;
+    background:#EDEAD9 url('[GANTI: URL gambar produk]') center/cover no-repeat;
+  }
+  .card-body{padding:18px 18px 20px;}
+  .card-title{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:19px;
+    margin-bottom:8px;
+  }
+  .card-text{
+    font-size:14.5px;
+    color:var(--ink-soft);
+    margin-bottom:14px;
+  }
+  .card-tags{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:16px;
+  }
+  .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:.03em;
+    color:var(--teal-deep);
+    background:#E7F0EE;
+    border-radius:20px;
+    padding:4px 10px;
+  }
+
+  /* Receipt-style CTA button */
+  .cta{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:var(--teal);
+    color:#fff;
+    font-family:'Work Sans', sans-serif;
+    font-weight:600;
+    font-size:15px;
+    padding:13px 18px;
+    border-radius:8px;
+    position:relative;
+    transition:background .15s ease;
+  }
+  .cta:hover{background:var(--teal-deep);}
+  .cta::after{
+    content:'↗';
+    margin-left:6px;
+  }
+
+  /* ---------- Trust / about section ---------- */
+  .trust{
+    margin-top:36px;
+    padding:22px 0;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .trust h2{
+    font-family:'Fraunces', serif;
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:10px;
+  }
+  .trust p{
+    font-size:14px;
+    color:var(--ink-soft);
+    margin-bottom:10px;
+  }
+
+  /* ---------- Disclosure ---------- */
+  .disclosure{
+    margin-top:24px;
+    padding:16px 18px;
+    background:#EFEBDD;
+    border-radius:10px;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    line-height:1.55;
+  }
+  .disclosure strong{color:var(--ink);}
+
+  /* ---------- Footer ---------- */
+  footer{
+    padding:28px 0 40px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--ink-soft);
+    text-align:center;
+  }
+  footer a{color:var(--teal-deep);}
+  .foot-links{
+    margin-top:8px;
+    display:flex;
+    justify-content:center;
+    gap:14px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<div class="eyebrow-strip">[GANTI: Nama Brand/Akun] — Rekomendasi Belanja Pilihan</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">Review &amp; Rekomendasi</div>
+    <h1>[GANTI: Judul utama halaman, misal] 5 <em>produk favorit</em> minggu ini yang worth it dibeli</h1>
+    <p class="hero-sub">[GANTI: 1-2 kalimat pembuka yang jelasin konteks halaman ini — kenapa kamu bikin daftar ini, siapa yang cocok baca.]</p>
+    <div class="hero-meta">
+      <span class="avatar-dot"></span>
+      <span>[GANTI: Nama Kamu/Persona] · Diperbarui [GANTI: bulan tahun]</span>
+    </div>
+  </header>
+
+  <section class="intro">
+    <p>[GANTI: Paragraf konten asli 1 — cerita singkat/konteks personal, gaya curhat. Ini bagian penting supaya halaman dianggap konten asli, bukan cuma link dump.]</p>
+    <p>[GANTI: Paragraf konten asli 2 — opsional, bisa lanjutan cerita atau kriteria kamu memilih produk di bawah ini.]</p>
+  </section>
+
+  <section class="list">
+
+    <!-- ==== CARD 1 — duplikasi blok <article> ini untuk tiap produk ==== -->
+    <article class="card">
+      <span class="card-rank">01</span>
+      <div class="card-photo"></div>
+      <div class="card-body">
+        <h3 class="card-title">[GANTI: Nama Produk 1]</h3>
+        <p class="card-text">[GANTI: Review singkat 2-4 kalimat — jujur, spesifik, bukan klaim berlebihan.]</p>
+        <div class="card-tags">
+          <span class="tag">[GANTI: tag]</span>
+          <span class="tag">[GANTI: tag]</span>
+        </div>
+        <a class="cta" href="[GANTI: link affiliate Shopee produk 1]" target="_blank" rel="nofollow sponsored noopener">Cek di Shopee</a>
+      </div>
+    </article>
+
+    <!-- ==== CARD 2 ==== -->
+    <article class="card">
+      <span class="card-rank">02</span>
+      <div class="card-photo"></div>
+      <div class="card-body">
+        <h3 class="card-title">[GANTI: Nama Produk 2]</h3>
+        <p class="card-text">[GANTI: Review singkat]</p>
+        <div class="card-tags">
+          <span class="tag">[GANTI: tag]</span>
+        </div>
+        <a class="cta" href="[GANTI: link affiliate Shopee produk 2]" target="_blank" rel="nofollow sponsored noopener">Cek di Shopee</a>
+      </div>
+    </article>
+
+    <!-- ==== CARD 3 — tambah/hapus sesuai jumlah produk ==== -->
+    <article class="card">
+      <span class="card-rank">03</span>
+      <div class="card-photo"></div>
+      <div class="card-body">
+        <h3 class="card-title">[GANTI: Nama Produk 3]</h3>
+        <p class="card-text">[GANTI: Review singkat]</p>
+        <div class="card-tags">
+          <span class="tag">[GANTI: tag]</span>
+        </div>
+        <a class="cta" href="[GANTI: link affiliate Shopee produk 3]" target="_blank" rel="nofollow sponsored noopener">Cek di Shopee</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="trust">
+    <h2>Tentang [GANTI: nama brand/akun]</h2>
+    <p>[GANTI: 2-3 kalimat tentang siapa kamu/akun ini — bikin halaman kelihatan kredibel, bukan halaman sekali pakai.]</p>
+  </section>
+
+  <div class="disclosure">
+    <strong>Disclosure:</strong> Halaman ini berisi tautan afiliasi Shopee. Jika Anda membeli melalui tautan di halaman ini, kami bisa mendapat komisi kecil tanpa biaya tambahan apa pun untuk Anda. Semua rekomendasi ditulis berdasarkan pendapat kami sendiri.
+  </div>
+
+  <footer>
+    <div>© [GANTI: tahun] [GANTI: nama brand]. Semua hak dilindungi.</div>
+    <div class="foot-links">
+      <a href="[GANTI: link ke halaman privacy policy]">Privacy Policy</a>
+      <a href="[GANTI: link kontak/about, atau mailto:]">Kontak</a>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
